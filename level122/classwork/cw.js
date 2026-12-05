@@ -15,39 +15,39 @@
 4. გამოიძახე getAge() და გამოიტანე მანქანის ასაკი.
 5. გამოიძახე startEngine(). */
 
-class Car {
-    constructor(brand,model,year,color){
-        this.brand = brand
-        this.model = model
-        this.year = year
-        this.color = color
-    }
+// class Car {
+//     constructor(brand,model,year,color){
+//         this.brand = brand
+//         this.model = model
+//         this.year = year
+//         this.color = color
+//     }
 
-    getInfo(){
-        console.log(this.brand,this.model,this.year,this.color)
-    }
+//     getInfo(){
+//         console.log(this.brand,this.model,this.year,this.color)
+//     }
 
-    changeColor(newColor){
-        this.color = newColor
-    }
+//     changeColor(newColor){
+//         this.color = newColor
+//     }
 
-    getAge(){
-        console.log(2026 - this.year)
-    }
+//     getAge(){
+//         console.log(2026 - this.year)
+//     }
 
-    startEngine(){
-        console.log("მანქანის ძრავა ჩაირთო")
-    }
-}
+//     startEngine(){
+//         console.log("მანქანის ძრავა ჩაირთო")
+//     }
+// }
 
-let car1 = new Car("bmw","z4","2020","red")
+// let car1 = new Car("bmw","z4","2020","red")
 
-car1.getInfo()
+// car1.getInfo()
 
-car1.changeColor("green")
+// car1.changeColor("green")
 
-car1.getInfo()
+// car1.getInfo()
 
-car1.getAge()
+// car1.getAge()
 
-car1.startEngine()
+// car1.startEngine()
