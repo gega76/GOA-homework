@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+}
+
+.yellow{
+    color: yellow;
+}
+
+.bgcolor{
+    background-color: red;
+}
+
+
+.borderradius{
+    border-radius: 10px;
+}
+
+.size{
+    font-size: 40px;
+}
+
+.border{
+    border: 3px dashed;
+}

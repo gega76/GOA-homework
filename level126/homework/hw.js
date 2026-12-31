@@ -208,6 +208,12 @@ JavaScript-ში:
 // console.log(team1.innerHTML)
 // console.log(team1.textContent)
 
+// let newl = Array.from(athletes)
+
+// let names = newl.map(i=>i.textContent)
+
+// console.log(names)
+
 
 
 /*6)HTML-ში შექმენით:
@@ -234,7 +240,74 @@ JavaScript-ში შეასრულეთ:
    - სხვა შემთხვევაში — Needs Improvement.
 10. statistics ელემენტიდან გამოიტანეთ innerText, textContent და innerHTML. */
 
+// let students = document.querySelectorAll(".student")
 
+// students.forEach((item,index) =>{
+//     console.log(index,item.querySelector("h2").textContent)
+// })
+
+// let realList = Array.from(students)
+
+// let names = realList.map((item)=>{
+//     return item.querySelector("h2").textContent
+// })
+
+// console.log(names)
+
+// let moreThan80 = realList.filter(item =>{
+//     let score = Number(item.querySelectorAll("p")[1].textContent)
+
+//     return score > 80
+// })
+
+// console.log(moreThan80)
+
+// let score95 = realList.find(item =>{
+//     let score = Number(item.querySelectorAll("p")[1].textContent)
+
+//     return score === 95
+// })
+
+// console.log(score95)
+
+
+// let age = realList.findIndex(item => {
+//     let age = Number(item.querySelectorAll("p")[0].textContent)
+
+//     return age === 20
+// })
+
+// console.log(age)
+
+// let score100 = realList.some(item =>{
+//     let score = Number(item.querySelectorAll("p")[1].textContent)
+
+//     return score === 100
+// })
+
+// console.log(score100)
+
+
+// let morethan50 = realList.every(item =>{
+//     let score = Number(item.querySelectorAll("p")[1].textContent)
+
+
+//     return score > 50
+// })
+
+// console.log(morethan50)
+
+// students.forEach(item =>{
+//     let score = Number(item.querySelectorAll("p")[1].textContent)
+
+//     if(score > 90){
+//         item.innerHTML += "<p>Excellent</p>"
+//     }else if(score > 70){
+//         item.innerHTML += "<p>good</p>"
+//     }else{
+//         item.innerHTML += "<p>needs improvement</p>"
+//     }
+// })
 
 
 
@@ -266,10 +339,58 @@ JavaScript-ში შეასრულეთ:
 10. shop-info ელემენტზე გამოიყენეთ innerHTML და ჩასვით ახალი HTML სტრუქტურა, რომელშიც გამოჩნდება მაღაზიის სახელი და პროდუქტების რაოდენობა. */
 
 
+// let product = document.getElementsByClassName("product")
+
+// for(let i = 0;i < product.length; i++){
+//   console.log(product[i].innerText, i)
+// }
+
+// let productl = Array.from(product)
+
+// let mapped = productl.map(item => {
+//   return item.querySelector("h2").textContent
+// })
+
+// let filtered = productl.filter(item => item.querySelector("p").textContent > 100)
+
+// let fined = productl.find(item => item.querySelector("h2").textContent = "Laptop")
+
+// let onlyvalue = productl.map(item => item.querySelector("p").textContent)
 
 
+// let reduced = onlyvalue.reduce((acc, curr)=>{
+//   return Number(acc) + Number(curr)
+// })
 
+// let somed = productl.some(item =>{
+//   return item.querySelectorAll("p")[2].textContent == 0
+// })
 
+// for(let i of productl){
+//   if(i.querySelectorAll("p")[2].textContent > 10){
+//     console.log("ბევრი მარაგია")
+//   }else if(i.querySelectorAll("p")[2].textContent <= 10 && i.querySelectorAll("p")[2].textContent >= 1){
+//     console.log("მარაგი ცოტაა")
+//   }else{
+//     console.log("ამოწურულია")
+//   }
+// }
+
+// let shopinfo = document.getElementsByClassName("shop-info")
+
+// let map = productl.map(item => Number(item.querySelectorAll("p")[2].textContent))
+// let sum = 0
+// for(let i of map){
+//   sum += i
+// }
+
+// shopinfo[0].innerHTML = `
+// <div>
+//   <h1>OnlineShop</h1>
+//   <p>${sum}</p>
+// </div>`
+
+// console.log(shopinfo)
 
 
 
@@ -306,3 +427,73 @@ JavaScript-ში შეასრულეთ:
     - ფასების ჯამი.
 13. innerText-ით გამოიტანეთ თავშესაფრის მთავარი სათაური.
 14. textContent-ით გამოიტანეთ shelter-info ელემენტის სრული ტექსტი. */
+
+// let animals = document.querySelectorAll(".animal")
+
+// animals.forEach((i,index)=>{
+//   console.log(i.textContent, index)
+// })
+
+// let animalslist = Array.from(animals)
+
+// let names = animalslist.map(i=>i.querySelector("h2").textContent)
+
+// console.log(names)
+
+// let onlydogs = animalslist.filter(i=>i.querySelectorAll("p")[1].textContent == "Dog")
+
+// console.log(onlydogs)
+
+// let max = names.find(i=>i=="Max")
+
+// console.log(max)
+
+// let firstcat = animalslist.findIndex(i=>i.querySelectorAll("p")[1].textContent == "Cat")
+
+// console.log(firstcat)
+
+// let olderthan5 = animalslist.some(i=>i.querySelector("p").textContent > 5)
+
+// console.log(olderthan5)
+
+// let morethan0 = animalslist.every(i=>i.querySelectorAll("p")[2].textContent > 0)
+
+// console.log(morethan0)
+
+// let price = animalslist.map(i=>i.querySelectorAll("p")[2].textContent)
+
+// let sum = price.reduce((acc,curr)=>{
+//     return Number(acc) + Number(curr)
+// },0)
+
+// console.log(sum)
+
+// for(let i of animalslist){
+//   if(i.querySelector("p").textContent < 1){
+//       console.log("Baby")
+//   }else if(i.querySelector("p").textContent > 1 && i.querySelector("p").textContent < 5){
+//       console.log("Young")
+//   }else{
+//       console.log("Adult")
+//   }
+
+//   i.querySelectorAll("p")[3].textContent == "Adopted" ? console.log("Adopted") : console.log("Available")
+// }
+
+// let shelter = document.getElementsByClassName("shelter-info")
+
+// let onlycats = animalslist.filter(i=>i.querySelectorAll("p")[1].textContent == "Cat")
+
+// shelter[0].innerHTML = `
+// <div>
+//   <p>${animalslist.length}</p>
+//   <p>${onlydogs.length}</p>
+//   <p>${onlycats.length}</p>
+//   <p>${sum}</p>
+// </div>
+// `
+// let header = document.querySelector("h1")
+
+// console.log(header.innerText)
+
+// console.log(shelter[0].textContent)
